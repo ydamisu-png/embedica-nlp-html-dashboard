@@ -1,18 +1,8 @@
-﻿# nlp-text-processing-dashboard
+﻿# embedica-nlp-html-dashboard
+
+> **Originally:** `embedica_with_htmlsample`
+
+Professional project name preserving the original identity, technology stack, and purpose.
 
 ## Overview
-Professional software project maintained in this repository.
-
-## Technology Stack
-General
-
-## Project Structure
-This repository contains the application source code, configuration, and documentation for **nlp-text-processing-dashboard**.
-
-## Getting Started
-Refer to README.md for setup and run instructions.
-
-## Maintenance
-- Code style: EditorConfig enforced
-- Line endings: LF (Unix-style)
-- Documentation kept alongside source
+This repository contains the application source code and configuration for **embedica-nlp-html-dashboard**.

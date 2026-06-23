@@ -1,4 +1,7 @@
-﻿# nlp-text-processing-dashboard
+﻿# embedica-nlp-html-dashboard
+
+> **Originally:** `embedica_with_htmlsample`
+
 
 A professional software project built with **General**.
 
@@ -13,3 +16,4 @@ Install dependencies and follow framework-specific instructions to run locally.
 
 ## License
 See repository for license details.
+
